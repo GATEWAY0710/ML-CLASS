@@ -59,7 +59,7 @@ print("(first run downloads ~170MB - afterwards it is cached)")
 # CIFAR-10 has 10 classes of real photos. We keep ONLY:
 #   class 3 = cat,  class 5 = dog
 def keep_cats_dogs(X, y):
-    mask = (y == 3) | (y == 5)
+    mask = (X == 3) | (y == 5)
     X_keep = X[mask]
     y_keep = y[mask]
     # Remap: cat -> 0, dog -> 1
@@ -85,6 +85,7 @@ X_train_t = torch.tensor(np.transpose(X_train, (0, 3, 1, 2)), dtype=torch.float3
 y_train_t = torch.tensor(y_train, dtype=torch.long)
 X_test_t = torch.tensor(np.transpose(X_test, (0, 3, 1, 2)), dtype=torch.float32)
 y_test_t = torch.tensor(y_test, dtype=torch.long)
+print(x_train_all.shape)
 
 # =====================================================================
 # 2. Build the CNN for Cat vs Dog Classification
