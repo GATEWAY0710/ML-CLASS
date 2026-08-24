@@ -167,21 +167,3 @@ for seed in mid_seeds:
     gen_text = "".join(idx_to_char[t] for t in generated)
     print(f"  Seed: \"{seed}\"  ->  Generated: \"{gen_text}\"")
 print()
-
-# =====================================================================
-# 6. Plotting the Loss Curve (Using Matplotlib)
-# =====================================================================
-fig, ax = plt.subplots(figsize=(10, 6), constrained_layout=True)
-ax.plot(range(1, 201), loss_history, label="Training Loss", color="royalblue", linewidth=2.5)
-ax.set_title("PyTorch RNN Loss Curve (Dummy Character Patterns)", fontsize=14, fontweight="bold", pad=15)
-ax.set_xlabel("Epoch", fontsize=12)
-ax.set_ylabel("Loss (Error)", fontsize=12)
-ax.grid(True, linestyle="--", alpha=0.5)
-ax.legend(fontsize=10)
-
-script_dir = os.path.dirname(os.path.abspath(__file__))
-plot_path = os.path.join(script_dir, "pytorch_dummy_loss_curve.png")
-fig.savefig(plot_path, dpi=300)
-plt.close(fig)
-
-print(f"Loss curve plot saved to: {plot_path}")

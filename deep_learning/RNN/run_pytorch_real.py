@@ -238,21 +238,3 @@ for seed in seeds:
 
 print("=" * 60)
 
-# =====================================================================
-# 7. Plotting the Loss Curve (Using Matplotlib)
-# =====================================================================
-fig, ax = plt.subplots(figsize=(10, 6), constrained_layout=True)
-ax.plot(range(1, 21), loss_history, label="Training Loss",
-        color="crimson", linewidth=2.5)
-ax.set_title("PyTorch RNN Loss Curve (Alice in Wonderland Character-Level LM)",
-             fontsize=14, fontweight="bold", pad=15)
-ax.set_xlabel("Epoch", fontsize=12)
-ax.set_ylabel("Loss (Error)", fontsize=12)
-ax.grid(True, linestyle="--", alpha=0.5)
-ax.legend(fontsize=10)
-
-plot_path = os.path.join(script_dir, "pytorch_alice_loss_curve.png")
-fig.savefig(plot_path, dpi=300)
-plt.close(fig)
-
-print(f"\nLoss curve plot saved to: {plot_path}")
