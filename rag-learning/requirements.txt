@@ -1,0 +1,40 @@
+# =====================================================================
+# RAG Learning - Python dependencies
+#
+# Install everything with:
+#   pip install -r requirements.txt
+#
+# These are grouped so you can install only what you need for a section.
+# =====================================================================
+
+# --- Core: needed for almost everything ---
+numpy
+python-dotenv
+httpx
+
+# --- Embeddings (Hugging Face, runs locally/offline) ---
+sentence-transformers
+
+# --- Vector search ---
+faiss-cpu
+qdrant-client
+rank-bm25
+
+# --- Document loading ---
+pypdf
+python-docx
+beautifulsoup4
+markdown
+
+# --- Database (pgvector) ---
+sqlalchemy
+psycopg2-binary
+
+# --- LangChain + LangGraph (Part 22-23) ---
+langchain
+langgraph
+
+# --- API (Part 24) ---
+fastapi
+uvicorn
+pydantic

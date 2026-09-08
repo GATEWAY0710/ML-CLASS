@@ -1,0 +1,30 @@
+Company IT Security Policy
+
+1. Passwords
+All employees must use strong passwords of at least 12 characters.
+Passwords must be changed every 90 days. Do not reuse passwords across
+systems. Use the company password manager.
+
+2. Email Security
+Do not open attachments from unknown senders. Report suspicious emails
+to the security team immediately. The company will never ask for your
+password by email.
+
+3. Data Protection
+Customer data must never be stored on personal devices. Use the approved
+cloud storage. When working with customer data, always use the encrypted
+laptop provided by the company.
+
+4. Software Installation
+Only approved software may be installed on company devices. If you need
+a tool, request it through the IT portal. Installing unapproved software
+may lead to disciplinary action.
+
+5. Remote Access
+Remote access uses a VPN. The VPN must be active whenever you connect to
+company systems from outside the office. Never share your VPN credentials.
+
+6. Incident Reporting
+If you suspect a security incident, report it within one hour to the
+security team. Do not attempt to fix the issue yourself. Preserve any
+evidence until the security team arrives.

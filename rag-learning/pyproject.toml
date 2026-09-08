@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-learning"
+version = "0.1.0"
+description = "A beginner-friendly RAG and vector database learning repository"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "python-dotenv",
+    "httpx",
+    "sentence-transformers",
+    "faiss-cpu",
+    "qdrant-client",
+    "rank-bm25",
+    "pypdf",
+    "python-docx",
+    "beautifulsoup4",
+    "markdown",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "langchain",
+    "langgraph",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rag = ["py.typed"]
